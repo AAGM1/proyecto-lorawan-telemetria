@@ -1,0 +1,6 @@
+# PlatformIO
+.pio/
+.vscode/
+
+# Credenciales del firmware
+firmware/heltec-base/src/secrets.h
